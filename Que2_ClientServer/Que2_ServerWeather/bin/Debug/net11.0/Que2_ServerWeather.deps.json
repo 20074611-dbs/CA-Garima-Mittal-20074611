@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "Que2_ServerWeather/1.0.0": {
+        "runtime": {
+          "Que2_ServerWeather.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Que2_ServerWeather/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

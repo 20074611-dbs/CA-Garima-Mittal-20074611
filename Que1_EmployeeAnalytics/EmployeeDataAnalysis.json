@@ -1,0 +1,135 @@
+{
+  "TotalEmployees": 20,
+  "TotalSalaryEmployeeExpense": 1123700,
+  "AverageEmployeeSalary": 56185,
+  "HighestPaid": {
+    "EmpId": 1009,
+    "EmpName": " Mia Brown",
+    "Department": " Engineering",
+    "Salary": 95000
+  },
+  "LowestPaid": {
+    "EmpId": 1008,
+    "EmpName": " Lucas Smith",
+    "Department": " Engineering",
+    "Salary": 5900
+  },
+  "DepartmentTotalCount": {
+    " Engineering": 6,
+    " Finance": 6,
+    " Marketing": 4,
+    " Operations": 4
+  },
+  "DepartmentAverageSalary": {
+    " Engineering": 53616.67,
+    " Finance": 66983.33,
+    " Marketing": 38775,
+    " Operations": 61250
+  },
+  "EmployeeSalAbove60000": [
+    {
+      "EmpId": 1001,
+      "EmpName": " Olivia Chen",
+      "Department": " Engineering",
+      "Salary": 92000
+    },
+    {
+      "EmpId": 1003,
+      "EmpName": " Emma Johnson",
+      "Department": " Finance",
+      "Salary": 78000
+    },
+    {
+      "EmpId": 1005,
+      "EmpName": " Ava Williams",
+      "Department": " Finance",
+      "Salary": 75000
+    },
+    {
+      "EmpId": 1007,
+      "EmpName": " Sophia Garcia",
+      "Department": " Operations",
+      "Salary": 73000
+    },
+    {
+      "EmpId": 1009,
+      "EmpName": " Mia Brown",
+      "Department": " Engineering",
+      "Salary": 95000
+    },
+    {
+      "EmpId": 1010,
+      "EmpName": " James Kelly",
+      "Department": " Finance",
+      "Salary": 81000
+    },
+    {
+      "EmpId": 1011,
+      "EmpName": " Isabella Davis",
+      "Department": " Marketing",
+      "Salary": 69000
+    },
+    {
+      "EmpId": 1012,
+      "EmpName": " Benjamin Wilson",
+      "Department": " Finance",
+      "Salary": 77000
+    },
+    {
+      "EmpId": 1015,
+      "EmpName": " Amelia Robinson",
+      "Department": " Operations",
+      "Salary": 74000
+    },
+    {
+      "EmpId": 1016,
+      "EmpName": " Daniel Lewis",
+      "Department": " Engineering",
+      "Salary": 61000
+    },
+    {
+      "EmpId": 1018,
+      "EmpName": " Alexander Young",
+      "Department": " Finance",
+      "Salary": 83000
+    },
+    {
+      "EmpId": 1019,
+      "EmpName": " Evelyn Hall",
+      "Department": " Marketing",
+      "Salary": 72000
+    }
+  ],
+  "EmployeeSalBelow10000": [
+    {
+      "EmpId": 1004,
+      "EmpName": " Noah Murphy",
+      "Department": " Marketing",
+      "Salary": 7100
+    },
+    {
+      "EmpId": 1008,
+      "EmpName": " Lucas Smith",
+      "Department": " Engineering",
+      "Salary": 5900
+    },
+    {
+      "EmpId": 1013,
+      "EmpName": " Charlotte Martin",
+      "Department": " Marketing",
+      "Salary": 7000
+    },
+    {
+      "EmpId": 1017,
+      "EmpName": " Harper Walker",
+      "Department": " Engineering",
+      "Salary": 9800
+    },
+    {
+      "EmpId": 1020,
+      "EmpName": " Michael Wright",
+      "Department": " Finance",
+      "Salary": 7900
+    }
+  ]
+}

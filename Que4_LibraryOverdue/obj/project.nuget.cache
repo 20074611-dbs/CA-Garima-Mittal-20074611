@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "O6P1mvYAX9k=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\garim\\Documents\\DBS Assignment\\Advance Programing\\CA-Garima-Mittal-20074611\\Que4_LibraryOverdue\\Que4_LibraryOverdue.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\garim\\.nuget\\packages\\npgsql\\11.0.0\\npgsql.11.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

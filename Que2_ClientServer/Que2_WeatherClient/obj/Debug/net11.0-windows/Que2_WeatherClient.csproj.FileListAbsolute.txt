@@ -1,0 +1,17 @@
+C:\Users\garim\Documents\DBS Assignment\Advance Programing\CA-Garima-Mittal-20074611\Que2_ClientServer\Que2_WeatherClient\obj\Debug\net11.0-windows\Que2_WeatherClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\garim\Documents\DBS Assignment\Advance Programing\CA-Garima-Mittal-20074611\Que2_ClientServer\Que2_WeatherClient\obj\Debug\net11.0-windows\Que2_WeatherClient.AssemblyInfoInputs.cache
+C:\Users\garim\Documents\DBS Assignment\Advance Programing\CA-Garima-Mittal-20074611\Que2_ClientServer\Que2_WeatherClient\obj\Debug\net11.0-windows\Que2_WeatherClient.AssemblyInfo.cs
+C:\Users\garim\Documents\DBS Assignment\Advance Programing\CA-Garima-Mittal-20074611\Que2_ClientServer\Que2_WeatherClient\obj\Debug\net11.0-windows\Que2_WeatherClient.csproj.CoreCompileInputs.cache
+C:\Users\garim\Documents\DBS Assignment\Advance Programing\CA-Garima-Mittal-20074611\Que2_ClientServer\Que2_WeatherClient\obj\Debug\net11.0-windows\Que2_WeatherClient.sourcelink.json
+C:\Users\garim\Documents\DBS Assignment\Advance Programing\CA-Garima-Mittal-20074611\Que2_ClientServer\Que2_WeatherClient\bin\Debug\net11.0-windows\Que2_WeatherClient.exe
+C:\Users\garim\Documents\DBS Assignment\Advance Programing\CA-Garima-Mittal-20074611\Que2_ClientServer\Que2_WeatherClient\bin\Debug\net11.0-windows\Que2_WeatherClient.deps.json
+C:\Users\garim\Documents\DBS Assignment\Advance Programing\CA-Garima-Mittal-20074611\Que2_ClientServer\Que2_WeatherClient\bin\Debug\net11.0-windows\Que2_WeatherClient.runtimeconfig.json
+C:\Users\garim\Documents\DBS Assignment\Advance Programing\CA-Garima-Mittal-20074611\Que2_ClientServer\Que2_WeatherClient\bin\Debug\net11.0-windows\Que2_WeatherClient.runtimeconfig.dev.json
+C:\Users\garim\Documents\DBS Assignment\Advance Programing\CA-Garima-Mittal-20074611\Que2_ClientServer\Que2_WeatherClient\bin\Debug\net11.0-windows\Que2_WeatherClient.dll
+C:\Users\garim\Documents\DBS Assignment\Advance Programing\CA-Garima-Mittal-20074611\Que2_ClientServer\Que2_WeatherClient\bin\Debug\net11.0-windows\Que2_WeatherClient.pdb
+C:\Users\garim\Documents\DBS Assignment\Advance Programing\CA-Garima-Mittal-20074611\Que2_ClientServer\Que2_WeatherClient\obj\Debug\net11.0-windows\Que2_WeatherClient.dll
+C:\Users\garim\Documents\DBS Assignment\Advance Programing\CA-Garima-Mittal-20074611\Que2_ClientServer\Que2_WeatherClient\obj\Debug\net11.0-windows\refint\Que2_WeatherClient.dll
+C:\Users\garim\Documents\DBS Assignment\Advance Programing\CA-Garima-Mittal-20074611\Que2_ClientServer\Que2_WeatherClient\obj\Debug\net11.0-windows\Que2_WeatherClient.pdb
+C:\Users\garim\Documents\DBS Assignment\Advance Programing\CA-Garima-Mittal-20074611\Que2_ClientServer\Que2_WeatherClient\obj\Debug\net11.0-windows\Que2_WeatherClient.genruntimeconfig.cache
+C:\Users\garim\Documents\DBS Assignment\Advance Programing\CA-Garima-Mittal-20074611\Que2_ClientServer\Que2_WeatherClient\obj\Debug\net11.0-windows\ref\Que2_WeatherClient.dll
+C:\Users\garim\Documents\DBS Assignment\Advance Programing\CA-Garima-Mittal-20074611\Que2_ClientServer\Que2_WeatherClient\obj\Debug\net11.0-windows\Que2_Wea.71A3F352.Up2Date
