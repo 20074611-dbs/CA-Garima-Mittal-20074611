@@ -1,0 +1,94 @@
+{
+  "cities": [
+    {
+      "city": "Dublin",
+      "county": "County Dublin",
+      "current_temperature_c": 11,
+      "current_conditions": "Mostly cloudy",
+      "forecast_high_c": 13,
+      "forecast_low_c": 7,
+      "forecast_summary": "Mostly dry tonight with clear spells; showers possible during the day."
+    },
+    {
+      "city": "Cork",
+      "county": "County Cork",
+      "current_temperature_c": 10,
+      "current_conditions": "Mostly cloudy",
+      "forecast_high_c": 14,
+      "forecast_low_c": 6,
+      "forecast_summary": "Mostly dry tonight with clear spells; showers possible during the day."
+    },
+    {
+      "city": "Galway",
+      "county": "County Galway",
+      "current_temperature_c": 10,
+      "current_conditions": "Light showers",
+      "forecast_high_c": 15,
+      "forecast_low_c": 7,
+      "forecast_summary": "Light showers, with showers becoming more frequent through the evening."
+    },
+    {
+      "city": "Limerick",
+      "county": "County Limerick",
+      "current_temperature_c": 14,
+      "current_conditions": "Light rain",
+      "forecast_high_c": 14,
+      "forecast_low_c": 7,
+      "forecast_summary": "Light rain with cloudy conditions; showers may occur later tonight."
+    },
+    {
+      "city": "Waterford",
+      "county": "County Waterford",
+      "current_temperature_c": 15,
+      "current_conditions": null,
+      "forecast_high_c": 16.1,
+      "forecast_low_c": 10.9,
+      "forecast_summary": "Overcast throughout the day, with strong southwesterly winds and very little rainfall."
+    },
+    {
+      "city": "Kilkenny",
+      "county": "County Kilkenny",
+      "current_temperature_c": 13,
+      "current_conditions": "Overcast",
+      "forecast_high_c": 15,
+      "forecast_low_c": 7,
+      "forecast_summary": "Overcast throughout the day with little or no rainfall."
+    },
+    {
+      "city": "Sligo",
+      "county": "County Sligo",
+      "current_temperature_c": 14,
+      "current_conditions": "Overcast with rain showers",
+      "forecast_high_c": 15.3,
+      "forecast_low_c": 9.4,
+      "forecast_summary": "Overcast in the morning, with patchy rain during the afternoon and heavier rain showers in the evening."
+    },
+    {
+      "city": "Drogheda",
+      "county": "County Louth",
+      "current_temperature_c": 10,
+      "current_conditions": "Cloudy with showers",
+      "forecast_high_c": 14,
+      "forecast_low_c": 7,
+      "forecast_summary": "Cloudy with a couple of showers and breezy conditions. Rain is expected to clear later, with some drier spells."
+    },
+    {
+      "city": "Dundalk",
+      "county": "County Louth",
+      "current_temperature_c": 12,
+      "current_conditions": "A few clouds",
+      "forecast_high_c": 13,
+      "forecast_low_c": 6,
+      "forecast_summary": "Partly cloudy with some showers possible during the day, becoming clearer in the evening."
+    },
+    {
+      "city": "Letterkenny",
+      "county": "County Donegal",
+      "current_temperature_c": 16,
+      "current_conditions": "Partly cloudy",
+      "forecast_high_c": 17,
+      "forecast_low_c": 11,
+      "forecast_summary": "Partly cloudy with a chance of showers, becoming showery through the evening."
+    }
+  ]
+}
